@@ -30,7 +30,7 @@ jobs:
       - name: Export Web build
         run: |
           mkdir -p game/build/web
-          godot --headless --path game --export-release "Web" game/build/web/index.html
+          godot --headless --path game --export-release "Web" build/web/index.html
 
       - name: Upload Pages artifact
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
